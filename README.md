@@ -1,2 +1,13 @@
-# Window-Tab-Handling-Automation-using-Selenium-WebDriver-and-TestNG
-Window &amp; Tab Handling Automation using Selenium WebDriver and TestNG. This project demonstrates how to automate multiple browser windows and tabs, switch between them, close specific windows, and return to the main window using WebDriver. Includes base setup, reusable framework structure, and TestNG execution.
+# 🚀 Selenium Window & Tab Handling Automation (TestNG + Java)
+
+This project demonstrates **window and tab handling automation** using  
+**Selenium WebDriver, TestNG, Maven, and WebDriverManager**.
+
+It covers how to:
+
+- Open a new browser window or tab
+- Switch between Main Window ⇄ Child Windows
+- Handle multiple window handles
+- Close specific windows
+- Switch back to the main parent window
+- Work with iFrames (W3Schools demo)
